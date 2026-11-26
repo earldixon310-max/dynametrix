@@ -1,0 +1,26 @@
+FC-02 v1 — Blocker #1: on-disk SHA-256 of the canonical RTVP-folder files
+=========================================================================
+Purpose: the different-reasoner cold pass must confirm the bytes it reviews hash
+to these values (defeats stale/truncated-copy drift). On PASS, copy the
+fc02v1_test.py hash into FC02_V1_PREREG.md §9 "Different-reasoner cold pass cleared".
+
+----------------------------------------------------------------------------
+v2 — 2026-06-15, AFTER the _spectral connectivity hardening (skip all zero-eigenvalue
+modes via pinned EIG_ZERO_TOL=1e-6). This edited fc02v1_test.py, FC02_V1_PREREG.md,
+and FC02_V1_HARNESS_COLDPASS_CHARGE.md. RE-RUN Get-FileHash and record below; have the
+reviewer bless the one-line _spectral diff (+ ε pin) against these v2 hashes before LOCK.
+
+SHA256  5EC3FBA855F02B20D8C99917EC606A493502F0A26A1974EF8F5153BFCF06310B  fc02v1_test.py
+SHA256  2DEFB2D97357C14670E2EC6B71E6A018F5415563E0827B87C3442E682FB5645A  fc02v1_capture.py  (unchanged from v1)
+SHA256  BCD4BF71558B6CC167A848D47C85717F53F66DBB4E1D83C09F88E6443AFE371E  FC02_V1_PREREG.md
+SHA256  5530223067AFACF3D94603A31E8E915170556931B3FACC2456D62E2E11D8C743  FC02_V1_HARNESS_COLDPASS_CHARGE.md
+  (v2 recorded 2026-06-15, post _spectral connectivity hardening; py_compile = OK)
+
+----------------------------------------------------------------------------
+v1 — 2026-06-15 (SUPERSEDED by the _spectral hardening above):
+  7467712AEDD4E30C8EE039377A98BF9D235D2609FDFDB8369806AA9B4B335B66  fc02v1_test.py
+  FD4F6A478316BC3E461C7B83546553D29DA7E58C68CA36F43929DBA04585E903  FC02_V1_PREREG.md
+  D6D3B8F46B3D28EF2804D7FA956B4811A847AA0AD55C37018C2355CC98A30847  FC02_V1_HARNESS_COLDPASS_CHARGE.md
+
+NOTE: any edit after the v2 re-hash invalidates it — re-run Get-FileHash and re-record
+before locking. The seal/run must be on the exact reviewed bytes.

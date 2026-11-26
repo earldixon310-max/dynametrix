@@ -1,0 +1,4 @@
+FC02_V1_PREREG.md -text
+FC02_V1_RESULT.md -text
+FC02_V1_BLOCKER1_HASHES.txt -text
+fc02v1_out/verdict.json -text

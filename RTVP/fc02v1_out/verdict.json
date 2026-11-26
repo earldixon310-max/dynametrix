@@ -1,0 +1,22 @@
+{
+  "G": -0.006814473557922973,
+  "auc_base": 0.5636543128624902,
+  "auc_full": 0.5568398393045673,
+  "q99_shuffle": 0.024506876174022738,
+  "gate": 0.03,
+  "disposition": "NULL",
+  "protocol": "transductive",
+  "n_pca": 50,
+  "n_edges": 4736,
+  "n_swaps": 47360,
+  "retention_plateau": 0.032210726351351346,
+  "retention_from_original": 0.032210726351351346,
+  "retention_from_mixed": 0.031186655405405418,
+  "exp_retention_analytic": 0.0310310937785336,
+  "retention_ceiling": 0.03704233530405404,
+  "mean_edges_retained": 0.031908783783783784,
+  "max_edges_retained": 0.040751689189189186,
+  "n_shuffle": 1000,
+  "n_items": 634,
+  "positives": 483
+}
